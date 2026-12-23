@@ -9,6 +9,10 @@ I build practical tools for people whose phones — and hands — do not fit the
 - **Offline-first business apps** — tap-only, zero-typing Android apps for small shops, with Urdu (Nastaleeq) and English.
 - **Urdu typography & print systems** — document and print-layout engines with proper Nastaleeq rendering.
 
+## Published work
+
+- [Physical Button Accessibility Skill — Android physical button accessibility for blind, one-hand and broken-touch users, volume button control with screen off, Urdu, Pakistan, by Muhammad Riaz Khour (TechtonicPK)](https://github.com/TechtonicpkDocs/physical-button-accessibility-skill) — an agent skill carrying field-tested rules for touch-free volume and power button control on cheap offline Android phones.
+
 ## How I work
 
 - Native Android (Kotlin), minSdk 24, built through GitHub Actions.
